@@ -5,13 +5,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nafis Abdullah Chowdhury | Accounting student and web builder</title>
-  <meta name="description" content="Portfolio of Nafis Abdullah Chowdhury, accounting student at Pacific State University, fast-bowling all-rounder and web builder in Los Angeles.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23A3262A'/><path d='M20 18 Q50 50 20 82 M80 18 Q50 50 80 82' stroke='white' stroke-width='4' fill='none' stroke-dasharray='6 5'/></svg>">
+  <meta name="description" content="Portfolio of Nafis Abdullah Chowdhury, accounting student at Pacific State University and web builder in Los Angeles.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314392C'/><text x='50' y='63' font-family='Georgia,serif' font-size='44' fill='white' text-anchor='middle'>NC</text><rect x='24' y='76' width='52' height='5' fill='%23B08A4E'/></svg>">
 
   <!-- Fonts from Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
@@ -21,10 +21,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top">
-        <svg class="brand-ball" viewBox="0 0 100 100" aria-hidden="true">
-          <circle cx="50" cy="50" r="46" fill="#A3262A"/>
-          <path d="M20 18 Q50 50 20 82 M80 18 Q50 50 80 82" stroke="#fff" stroke-width="5" fill="none" stroke-dasharray="7 6"/>
-        </svg>
+        <span class="monogram" aria-hidden="true">NC</span>
         Nafis A. Chowdhury
       </a>
       <nav class="site-nav" aria-label="Main">
@@ -45,23 +42,23 @@
         <div class="hero-text">
           <p class="hero-place">Los Angeles, California</p>
           <h1 id="hero-title">Nafis Abdullah Chowdhury</h1>
-          <p class="hero-lead">Accounting student at Pacific State University, working toward the CPA license and a career in sports finance. Off campus I'm a fast-bowling all-rounder for four cricket teams, and I build web tools for the game.</p>
+          <p class="hero-lead">Accounting student at Pacific State University, working toward the CPA license and a career in finance. I also build small, useful web tools with HTML, CSS and JavaScript.</p>
           <div class="hero-buttons">
             <a class="button button-light" href="resume.html">View My Résumé</a>
             <a class="button button-outline" href="#projects">See my projects</a>
           </div>
         </div>
 
-        <!-- Player profile card, like the ones on a cricket broadcast -->
-        <aside class="profile-card" aria-label="Player profile">
-          <p class="profile-title">Player profile</p>
-          <dl class="profile-list">
-            <div><dt>Role</dt><dd>Fast-bowling all-rounder</dd></div>
-            <div><dt>Studying</dt><dd>Accounting, class of 2030</dd></div>
-            <div><dt>Aiming for</dt><dd>CPA, sports finance</dd></div>
-            <div><dt>Speaks</dt><dd>English, Bengali, Hindi, Urdu</dd></div>
+        <!-- Quick facts card -->
+        <aside class="glance-card" aria-labelledby="glance-title">
+          <h2 class="glance-title" id="glance-title">At a glance</h2>
+          <dl class="glance-list">
+            <div><dt>Studying</dt><dd>Bachelor's degree in Accounting</dd></div>
+            <div><dt>University</dt><dd>Pacific State University</dd></div>
+            <div><dt>Graduating</dt><dd>2030 (expected)</dd></div>
+            <div><dt>Goal</dt><dd>CPA license</dd></div>
             <div><dt>Builds with</dt><dd>HTML, CSS, JavaScript</dd></div>
-            <div><dt>Teams</dt><dd>Rising Stars, Bengal Gladiators, SoCal Sultans, Striker USA</dd></div>
+            <div><dt>Languages</dt><dd>English, Bengali, Hindi, Urdu</dd></div>
           </dl>
         </aside>
       </div>
@@ -72,9 +69,9 @@
       <div class="container about-inner">
         <div class="about-text">
           <h2 id="about-title">About me</h2>
-          <p>I'm a first-year accounting student at Pacific State University in Los Angeles. I like work where the numbers have to be exactly right, and I want to bring that care to the business side of sport.</p>
-          <p>Cricket is the other half of my life. I'm known as one of the fastest bowlers in California's Bengali cricket community, and that pace taught me discipline, teamwork and how to stay calm under pressure.</p>
-          <p>In my Introduction to Programming course I found a third interest: building things for the web. My favourite project measures how fast a bowler bowls from a phone video.</p>
+          <p>I'm a first-year accounting student at Pacific State University in Los Angeles. I like work where the numbers have to be exactly right, which is what drew me to accounting.</p>
+          <p>In my Introduction to Programming course I found a second interest: building things for the web. I enjoy turning an everyday problem into a small tool that anyone can open in a browser.</p>
+          <p>I'm a confident presenter and I speak four languages. Outside class I play competitive cricket, which has taught me teamwork and how to stay calm under pressure.</p>
         </div>
 
         <div class="interests">
@@ -85,16 +82,16 @@
               <span class="interest-note">Bachelor's degree, then the CPA exam</span>
             </li>
             <li>
-              <span class="interest-name">Sports finance</span>
-              <span class="interest-note">Budgets, contracts and the business of clubs and leagues</span>
+              <span class="interest-name">Corporate and sports finance</span>
+              <span class="interest-note">Budgets, contracts and how organizations manage money</span>
             </li>
             <li>
               <span class="interest-name">Web development</span>
               <span class="interest-note">Small, useful tools built with HTML, CSS and JavaScript</span>
             </li>
             <li>
-              <span class="interest-name">Cricket analytics</span>
-              <span class="interest-note">Using data and video to measure performance</span>
+              <span class="interest-name">Data and analytics</span>
+              <span class="interest-note">Using data to measure results and support decisions</span>
             </li>
           </ul>
         </div>
@@ -134,12 +131,12 @@
             </div>
           </div>
 
-          <!-- A small picture of the app's result board -->
+          <!-- A small picture of the app's result -->
           <div class="project-visual" aria-hidden="true">
             <p class="mini-label">Speed gun equivalent</p>
             <p class="mini-speed">139.6<span>km/h</span></p>
             <p class="mini-range">Likely between 133.9 and 145.3 km/h</p>
-            <p class="mini-tag">Fast-medium</p>
+            <p class="mini-tag">Sample result</p>
           </div>
         </article>
 
@@ -147,7 +144,7 @@
         <div class="project-grid">
           <article class="project">
             <h3>Personal website, version 2</h3>
-            <p class="project-summary">A detailed personal site with a four-language greeting switcher, a cricket team sheet and a contact form that checks your input before sending.</p>
+            <p class="project-summary">A detailed personal site with a four-language greeting switcher and a contact form that checks your input before sending.</p>
             <p><strong>My contribution:</strong> designed the layout, wrote the content and code, and made it work on phones.</p>
             <p class="project-tools">HTML, CSS, JavaScript, form validation, responsive design</p>
             <div class="project-links">
@@ -158,7 +155,7 @@
 
           <article class="project">
             <h3>My first website</h3>
-            <p class="project-summary">My first page on the web: who I am, what I study, my skills and my sports, with a button that copies my email address.</p>
+            <p class="project-summary">My first page on the web: who I am, what I study and my skills, with a button that copies my email address.</p>
             <p><strong>My contribution:</strong> built and published the whole page on GitHub Pages.</p>
             <p class="project-tools">HTML, CSS, JavaScript, GitHub Pages</p>
             <div class="project-links">
@@ -201,7 +198,7 @@
       <div class="container connect-inner">
         <div>
           <h2 id="connect-title">Let's connect</h2>
-          <p>I'm open to internships, study groups and a game of cricket. The best way to reach me is email or LinkedIn.</p>
+          <p>I'm always happy to join a study group, work on a class project or talk about accounting and code. The best way to reach me is email or LinkedIn.</p>
         </div>
         <ul class="connect-list">
           <li><a class="connect-link" href="mailto:chynafisabdullah@gmail.com"><span class="connect-name">Email</span><span class="connect-detail">chynafisabdullah@gmail.com</span></a></li>
