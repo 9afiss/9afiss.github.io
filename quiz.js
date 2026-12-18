@@ -21,8 +21,8 @@ const questions = [
     answer: 2
   },
   {
-    text: "What is Nafis's role on a cricket team?",
-    choices: ["Wicket-keeper", "Spin bowler", "Opening batter", "Fast-bowling all-rounder"],
+    text: "Which city does Nafis live in?",
+    choices: ["San Francisco", "San Diego", "Sacramento", "Los Angeles"],
     answer: 3
   },
   {
@@ -157,7 +157,7 @@ function checkAnswers() {
 
 function scoreMessage(score) {
   if (score === questions.length) {
-    return "Perfect score! You know me like a teammate.";
+    return "Perfect score! You clearly read my page.";
   } else if (score >= 3) {
     return "Nice work. Read my About section to get the rest.";
   } else {
